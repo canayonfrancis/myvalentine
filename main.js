@@ -9,10 +9,12 @@ document.addEventListener("DOMContentLoaded", function () {
     const choiceBox = document.querySelector(".choice-box");
     const threedBox = document.querySelector(".threed-box");
     const questionText = document.querySelector(".question-box h1");
+    const ourPictures = document.querySelector(".our-pictures");
+    const questionTextThree = document.querySelector(".question-box h3");
     const yesButton = document.querySelector(".choice-box button:first-child");
     const noButton = document.querySelector(".choice-box button:last-child");
 
-    let partnerName = "JILLIAN"; // Replace with dynamic value
+    let partnerName = "Aki-`♡´-"; // Replace with dynamic value
     let noClickCount = 0; // Counter for No button clicks
 
     // Function to create typewriter effect
@@ -75,9 +77,12 @@ document.addEventListener("DOMContentLoaded", function () {
     }
     
     yesButton.addEventListener("click", function () {
-        questionText.innerHTML = `<span class="partner-name">${partnerName}</span><br><span class="love-text">I love you baby ❤️</span>`;
+        questionText.innerHTML = `<span class="partner-name">${partnerName}</span><br><span class="love-text">Yeyyyyy! I love you akiii🫂💗</span>`;
         choiceBox.style.display = "none"; // Hide choices
         threedBox.classList.remove("hide");
+        videoCard.style.display = "none"
+        ourPictures.style.visibility = "visible";
+        questionTextThree.style.display = "none";
 
         createHearts();
     });
@@ -97,7 +102,8 @@ document.addEventListener("DOMContentLoaded", function () {
             yesButton.style.padding = `${newYesSize / 2}px ${newYesSize}px`;
         } else {
             noButton.style.display = "none"; // Hide No button after 5 clicks
-            questionText.innerHTML += `<br><span class="no-choice-text">Did you really think you had a choice? 🤭</span>`;
+            questionTextThree.style.display = "none";
+            questionText.innerHTML += `<br><span class="no-choice-text">Aww, look at you thinking there was another option. 🤭</span>`;
         }
     });
 

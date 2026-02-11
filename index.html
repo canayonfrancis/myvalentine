@@ -38,12 +38,19 @@
     </div>
 
     <div class="body-wrapper background">
-        <nav>
+        <nav style="display: none">
             <div class="navbar-wrapper">
                 <div class="navlogo"><h2>LoveOh</h2></div>
                 <div class="navlinks"><a href=".">Refresh</a></div>
             </div>
         </nav>
+
+        <div style="visibility: hidden" class="our-pictures">
+            <img src="/assets/1121.jpg" width="300px" style="position: absolute;top: 0;right: 0;border-radius: 0 0 10px 10px;" alt="">
+            <img src="/assets/980.jpg" width="300px" style="position: absolute;top: 0;left: 0;border-radius: 0 0 10px 10px;" alt="">
+            <img src="/assets/207.jpg" width="300px" style="position: absolute;bottom: 0;left: 0;border-radius: 10px 10px 0 0;" alt="">
+            <img src="/assets/211.jpg" width="300px" style="position: absolute;bottom: 0;right: 0;border-radius: 10px 10px 0 0;" alt="">
+        </div>
 
         <div class="main-wrapper">
             <div class="aside-wrapper">
@@ -62,17 +69,20 @@
             <div class="main-section-wrapper">
                 <div class="threed-wrapper">
                     <div class="threed-box hide">
-                        <img src="assets/bears.gif" alt="Cute bears kissing">
+                        <img src="assets/210.jpg" alt="Cute bears kissing">
                     </div>
                 </div>  
                 <div class="question-wrapper">
                     <div class="question-box">
-                        <h1>I Have a Question to Ask!!!</h1>
+                        <div class="question-answer">
+                            <h1>Before you click away…</h1>
+                            <h3>This may affect your enzoy for the rest of his life.🥹</h3>
+                        </div>
                     </div>
                 </div>  
                 <div class="choice-wrapper">
                     <div class="click-box">
-                        <button>Click to find out</button>
+                        <button>Proceed with love</button>
                     </div>
                     <div class="choice-box hide">
                         <button>Yes ❤️</button>
@@ -83,7 +93,7 @@
 
             <div class="aside-wrapper">
                 <aside>
-                    <div class="aside-wrapper">
+                    <div class="aside-wrapper" style="display: none">
                         <div class="aside right">
                             <button id="mute-button"><i class="fa fa-volume-up"></i></button>
                             <input type="range" id="volume-slider" min="0" max="1" step="0.01" value="1">
@@ -93,7 +103,7 @@
             </div>
         </div>
 
-        <footer>
+        <footer style="display: none">
             <a href="https://github.com/2bTwist/Valentines-Day-Web-Project" target="_blank"><p>Designed by E <i style="font-size:20px" class="fa">&#xf09b;</i></p></a>
         </footer>
     </div>
